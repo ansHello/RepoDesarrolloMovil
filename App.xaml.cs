@@ -11,7 +11,7 @@ namespace T2_JARCOS
 
         protected override Window CreateWindow(IActivationState? activationState)
         {
-            return new Window(new Views.PaginaPrincipal());
+            return new Window(new NavigationPage(new Views.vLogin()));
         }
     }
 }

@@ -2,7 +2,7 @@ namespace T2_JARCOS.Views;
 //Hello there asad
 public partial class PaginaPrincipal : ContentPage
 {
-	public PaginaPrincipal()
+	public PaginaPrincipal(string usuario)
 	{
 		InitializeComponent();
         FechaPicker.Date = DateTime.Now;

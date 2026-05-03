@@ -4,11 +4,10 @@
              xmlns:local="clr-namespace:T2_JARCOS"
              x:Class="T2_JARCOS.App">
     <Application.Resources>
-        <ResourceDictionary>
-            <ResourceDictionary.MergedDictionaries>
-                <ResourceDictionary Source="Resources/Styles/Colors.xaml" />
-                <ResourceDictionary Source="Resources/Styles/Styles.xaml" />
-            </ResourceDictionary.MergedDictionaries>
-        </ResourceDictionary>
+        <Style x:Key="EstiloBoton" TargetType="Button">
+            <Setter Property="BorderColor" Value="BlueViolet"/>
+            <Setter Property="TextColor" Value="Beige"/>
+            <Setter Property="BackgroundColor" Value="Blue"/>
+        </Style>
     </Application.Resources>
 </Application>

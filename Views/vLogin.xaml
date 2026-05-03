@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="T2_JARCOS.Views.vLogin"
+             Title="Iniciar Sesión">
+
+    <VerticalStackLayout Padding="30" Spacing="14" VerticalOptions="Center">
+
+        <Label Text="UISRAEL" FontSize="28" FontAttributes="Bold"
+               HorizontalTextAlignment="Center"/>
+
+        <Label Text="Sistema de Calificaciones"
+               FontSize="14" TextColor="Gray"
+               HorizontalTextAlignment="Center" Margin="0,0,0,20"/>
+
+        <!-- Usuario -->
+        <Label Text="Usuario:"/>
+        <Entry x:Name="txtUsuario" Placeholder="Ingresa tu usuario"
+               AutomationId="usuario"/>
+        <Label x:Name="LblErrUsuario" Text="* Usuario incorrecto"
+               TextColor="Red" IsVisible="False" FontSize="12"/>
+
+        <!-- Contraseña -->
+        <Label Text="Contraseña:"/>
+        <Entry x:Name="txtPassword" Placeholder="Ingresa tu contraseña"
+               IsPassword="True"/>
+        <Label x:Name="LblErrPassword" Text="* Contraseña incorrecta"
+               TextColor="Red" IsVisible="False" FontSize="12"/>
+
+        <Label x:Name="LblErrGeneral" Text="* Usuario o contraseña incorrectos"
+               TextColor="Red" IsVisible="False" FontSize="12"/>
+
+        <!-- Botón -->
+        <Button Text="Ingresar"
+                BackgroundColor="#1A1A1A" TextColor="White"
+                CornerRadius="8" Margin="0,10,0,0"
+                Clicked="btnIniciar_Clicked"/>
+
+    </VerticalStackLayout>
+</ContentPage>
